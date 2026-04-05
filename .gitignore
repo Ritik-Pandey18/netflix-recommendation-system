@@ -1,0 +1,10 @@
+.streamlit/
+__pycache__/
+.ipynb_checkpoints/
+notebooks/
+
+models/
+*.pkl
+
+datasets/netflix_cleaned.csv
+datasets/netflix_features.csv
